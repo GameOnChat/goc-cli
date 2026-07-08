@@ -103,9 +103,9 @@ This component is scoped to Milestone 2. Progressive streaming (`chunk` events) 
 
 ### Step 2 — Session ID generation
 
-- [ ] Write failing test `tests/session.test.js`: assert `generateSessionId()` returns a valid UUID v4 string (matches `/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i`), and returns a different value on each call.
-- [ ] Implement `src/session.js`: exports `generateSessionId()` that calls `uuidv4()` from the `uuid` package and returns the result.
-- [ ] Make tests pass.
+- [x] Write failing test `tests/session.test.js`: assert `generateSessionId()` returns a valid UUID v4 string (matches `/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i`), and returns a different value on each call.
+- [x] Implement `src/session.js`: exports `generateSessionId()` that calls `uuidv4()` from the `uuid` package and returns the result.
+- [x] Make tests pass.
 
 **Verify:**
 - `generateSessionId()` returns a UUID v4 string matching the regex.
